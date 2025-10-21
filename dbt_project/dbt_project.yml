@@ -1,0 +1,9 @@
+name: 'retail_dbt'
+version: '1.0'
+profile: 'retail_profile'
+models:
+  retail_dbt:
+    staging:
+      materialized: view
+    marts:
+      materialized: table
